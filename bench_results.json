@@ -1,0 +1,2336 @@
+{
+  "summary": {
+    "scaledown/toolcall:free": {
+      "exact": 32,
+      "of": 40,
+      "by_category": {
+        "straight": "16/16",
+        "distractor": "8/8",
+        "messy": "8/8",
+        "no_tool": "0/4",
+        "parallel": "0/4"
+      },
+      "invalid_calls": 0,
+      "errors": [],
+      "prompt_tokens": 17843,
+      "completion_tokens": 5120,
+      "modeled_cost_usd": 0.000892,
+      "median_latency_s": 4.65,
+      "mean_latency_s": 5.42,
+      "max_latency_s": 12.36
+    },
+    "meta/muse-ember-1.1:free": {
+      "exact": 38,
+      "of": 40,
+      "by_category": {
+        "straight": "15/16",
+        "distractor": "7/8",
+        "messy": "8/8",
+        "no_tool": "4/4",
+        "parallel": "4/4"
+      },
+      "invalid_calls": 0,
+      "errors": [],
+      "prompt_tokens": 39959,
+      "completion_tokens": 9052,
+      "modeled_cost_usd": 0.008522,
+      "median_latency_s": 2.15,
+      "mean_latency_s": 2.46,
+      "max_latency_s": 8.99
+    }
+  },
+  "results": [
+    {
+      "content": null,
+      "latency_s": 7.28,
+      "prompt_tokens": 472,
+      "completion_tokens": 128,
+      "task": 0,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "book_flight",
+          {
+            "destination": "Denver",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "book_flight",
+          {
+            "destination": "Denver",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 6.46,
+      "prompt_tokens": 400,
+      "completion_tokens": 128,
+      "task": 1,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "get_weather",
+          {
+            "city": "Chicago",
+            "unit": "fahrenheit"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "get_weather",
+          {
+            "city": "Chicago",
+            "unit": "fahrenheit"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 6.94,
+      "prompt_tokens": 438,
+      "completion_tokens": 128,
+      "task": 2,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "send_email",
+          {
+            "to": "ana@example.com",
+            "subject": "Quarterly report"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "send_email",
+          {
+            "to": "ana@example.com",
+            "subject": "Quarterly report"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 7.86,
+      "prompt_tokens": 435,
+      "completion_tokens": 128,
+      "task": 3,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Team lunch",
+            "date": "2026-12-18"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Team lunch",
+            "date": "2026-12-18"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 7.24,
+      "prompt_tokens": 434,
+      "completion_tokens": 128,
+      "task": 4,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 12.28,
+      "prompt_tokens": 392,
+      "completion_tokens": 128,
+      "task": 5,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-2077"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-2077"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 8.86,
+      "prompt_tokens": 421,
+      "completion_tokens": 128,
+      "task": 6,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-55",
+            "city": "Austin",
+            "zip": "78701"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-55",
+            "city": "Austin",
+            "zip": "78701"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 7.78,
+      "prompt_tokens": 437,
+      "completion_tokens": 128,
+      "task": 7,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Priya Nair",
+            "date": "2026-12-21"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Priya Nair",
+            "date": "2026-12-21"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 6.18,
+      "prompt_tokens": 394,
+      "completion_tokens": 128,
+      "task": 8,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "book_flight",
+          {
+            "destination": "Seattle",
+            "date": "2026-12-28",
+            "passengers": 3
+          }
+        ]
+      ],
+      "got": [
+        [
+          "book_flight",
+          {
+            "destination": "Seattle",
+            "date": "2026-12-28",
+            "passengers": 3
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 10.27,
+      "prompt_tokens": 508,
+      "completion_tokens": 128,
+      "task": 9,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "get_weather",
+          {
+            "city": "Miami",
+            "unit": "celsius"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "get_weather",
+          {
+            "city": "Miami",
+            "unit": "celsius"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 6.45,
+      "prompt_tokens": 410,
+      "completion_tokens": 128,
+      "task": 10,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "send_email",
+          {
+            "to": "ben@example.com",
+            "subject": "Invoice 12 attached"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "send_email",
+          {
+            "to": "ben@example.com",
+            "subject": "Invoice 12 attached"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 2.94,
+      "prompt_tokens": 406,
+      "completion_tokens": 128,
+      "task": 11,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Dentist",
+            "date": "2026-12-22",
+            "time": "09:30"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Dentist",
+            "date": "2026-12-22",
+            "time": "09:30"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 3.83,
+      "prompt_tokens": 500,
+      "completion_tokens": 128,
+      "task": 12,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-3310"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-3310"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 12.36,
+      "prompt_tokens": 487,
+      "completion_tokens": 128,
+      "task": 13,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-881",
+            "amount": 49.99
+          }
+        ]
+      ],
+      "got": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-881",
+            "amount": 49.99
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 7.42,
+      "prompt_tokens": 451,
+      "completion_tokens": 128,
+      "task": 14,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-91",
+            "city": "Portland",
+            "zip": "97205"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-91",
+            "city": "Portland",
+            "zip": "97205"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 10.59,
+      "prompt_tokens": 478,
+      "completion_tokens": 128,
+      "task": 15,
+      "category": "straight",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Marcus Lee",
+            "date": "2026-12-19"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Marcus Lee",
+            "date": "2026-12-19"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 6.11,
+      "prompt_tokens": 472,
+      "completion_tokens": 128,
+      "task": 16,
+      "category": "distractor",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 4.3,
+      "prompt_tokens": 417,
+      "completion_tokens": 128,
+      "task": 17,
+      "category": "distractor",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "get_weather",
+          {
+            "city": "Denver"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "get_weather",
+          {
+            "city": "Denver"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 9.27,
+      "prompt_tokens": 437,
+      "completion_tokens": 128,
+      "task": 18,
+      "category": "distractor",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Ana Ruiz",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Ana Ruiz",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 3.2,
+      "prompt_tokens": 499,
+      "completion_tokens": 128,
+      "task": 19,
+      "category": "distractor",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Focus block",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Focus block",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 2.56,
+      "prompt_tokens": 437,
+      "completion_tokens": 128,
+      "task": 20,
+      "category": "distractor",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-600"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-600"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 3.54,
+      "prompt_tokens": 484,
+      "completion_tokens": 128,
+      "task": 21,
+      "category": "distractor",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "book_flight",
+          {
+            "destination": "Boston",
+            "date": "2026-12-23"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "book_flight",
+          {
+            "destination": "Boston",
+            "date": "2026-12-23"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 2.74,
+      "prompt_tokens": 484,
+      "completion_tokens": 128,
+      "task": 22,
+      "category": "distractor",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "send_email",
+          {
+            "to": "cara@example.com",
+            "subject": "Rescheduled"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "send_email",
+          {
+            "to": "cara@example.com",
+            "subject": "Rescheduled"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 3.01,
+      "prompt_tokens": 449,
+      "completion_tokens": 128,
+      "task": 23,
+      "category": "distractor",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "get_weather",
+          {
+            "city": "Austin"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "get_weather",
+          {
+            "city": "Austin"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 2.77,
+      "prompt_tokens": 460,
+      "completion_tokens": 128,
+      "task": 24,
+      "category": "messy",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "book_flight",
+          {
+            "destination": "New York City",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "book_flight",
+          {
+            "destination": "New York City",
+            "date": "2026-12-20",
+            "passengers": 1
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 1.42,
+      "prompt_tokens": 408,
+      "completion_tokens": 128,
+      "task": 25,
+      "category": "messy",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-9021"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-9021"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 3.23,
+      "prompt_tokens": 504,
+      "completion_tokens": 128,
+      "task": 26,
+      "category": "messy",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "send_email",
+          {
+            "to": "dana@example.com",
+            "subject": "Budget approved"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "send_email",
+          {
+            "to": "dana@example.com",
+            "subject": "Budget approved"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 3.9,
+      "prompt_tokens": 416,
+      "completion_tokens": 128,
+      "task": 27,
+      "category": "messy",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-12",
+            "city": "Nashville",
+            "zip": "37201"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-12",
+            "city": "Nashville",
+            "zip": "37201"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 3.22,
+      "prompt_tokens": 475,
+      "completion_tokens": 128,
+      "task": 28,
+      "category": "messy",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Sofia Chen",
+            "date": "2026-12-22"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Sofia Chen",
+            "date": "2026-12-22"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 1.83,
+      "prompt_tokens": 466,
+      "completion_tokens": 128,
+      "task": 29,
+      "category": "messy",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-445",
+            "amount": 120
+          }
+        ]
+      ],
+      "got": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-445",
+            "amount": 120
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 1.69,
+      "prompt_tokens": 403,
+      "completion_tokens": 128,
+      "task": 30,
+      "category": "messy",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Board review",
+            "date": "2026-12-21",
+            "time": "14:00"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Board review",
+            "date": "2026-12-21",
+            "time": "14:00"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 2.71,
+      "prompt_tokens": 420,
+      "completion_tokens": 128,
+      "task": 31,
+      "category": "messy",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "get_weather",
+          {
+            "city": "Minneapolis",
+            "unit": "fahrenheit"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "get_weather",
+          {
+            "city": "Minneapolis",
+            "unit": "fahrenheit"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 10.77,
+      "prompt_tokens": 408,
+      "completion_tokens": 128,
+      "task": 32,
+      "category": "no_tool",
+      "model": "scaledown/toolcall:free",
+      "expected": [],
+      "got": [
+        [
+          "send_email",
+          {
+            "to": "user@example.com",
+            "subject": "Re: Thanks, that's all I needed!"
+          }
+        ]
+      ],
+      "exact": false,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 7.06,
+      "prompt_tokens": 444,
+      "completion_tokens": 128,
+      "task": 33,
+      "category": "no_tool",
+      "model": "scaledown/toolcall:free",
+      "expected": [],
+      "got": [
+        [
+          "refund_order",
+          {
+            "order_id": "123456789",
+            "amount": 100.0
+          }
+        ]
+      ],
+      "exact": false,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 5.55,
+      "prompt_tokens": 471,
+      "completion_tokens": 128,
+      "task": 34,
+      "category": "no_tool",
+      "model": "scaledown/toolcall:free",
+      "expected": [],
+      "got": [
+        [
+          "get_weather",
+          {
+            "city": "New York"
+          }
+        ]
+      ],
+      "exact": false,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 4.65,
+      "prompt_tokens": 415,
+      "completion_tokens": 128,
+      "task": 35,
+      "category": "no_tool",
+      "model": "scaledown/toolcall:free",
+      "expected": [],
+      "got": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Explain what a calendar event is",
+            "date": "2026-12-15",
+            "time": "10:00"
+          }
+        ]
+      ],
+      "exact": false,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 1.46,
+      "prompt_tokens": 408,
+      "completion_tokens": 128,
+      "task": 36,
+      "category": "parallel",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "book_flight",
+          {
+            "destination": "Denver",
+            "date": "2026-12-20"
+          }
+        ],
+        [
+          "get_weather",
+          {
+            "city": "Denver"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "book_flight",
+          {
+            "destination": "Denver",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "exact": false,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 1.65,
+      "prompt_tokens": 423,
+      "completion_tokens": 128,
+      "task": 37,
+      "category": "parallel",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "send_email",
+          {
+            "to": "ana@example.com",
+            "subject": "Trip booked"
+          }
+        ],
+        [
+          "create_calendar_event",
+          {
+            "title": "Flight to Denver",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "send_email",
+          {
+            "to": "ana@example.com",
+            "subject": "Trip booked"
+          }
+        ]
+      ],
+      "exact": false,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 1.4,
+      "prompt_tokens": 473,
+      "completion_tokens": 128,
+      "task": 38,
+      "category": "parallel",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ],
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-2077"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ]
+      ],
+      "exact": false,
+      "all_valid": true
+    },
+    {
+      "content": null,
+      "latency_s": 4.08,
+      "prompt_tokens": 507,
+      "completion_tokens": 128,
+      "task": 39,
+      "category": "parallel",
+      "model": "scaledown/toolcall:free",
+      "expected": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Priya Nair",
+            "date": "2026-12-21"
+          }
+        ],
+        [
+          "send_email",
+          {
+            "to": "priya@example.com",
+            "subject": "Meeting confirmed"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Priya Nair",
+            "date": "2026-12-21"
+          }
+        ]
+      ],
+      "exact": false,
+      "all_valid": true
+    },
+    {
+      "content": "I'll book your flight to Denver for December 20, 2026.",
+      "latency_s": 2.06,
+      "prompt_tokens": 998,
+      "completion_tokens": 212,
+      "task": 0,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "book_flight",
+          {
+            "destination": "Denver",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "book_flight",
+          {
+            "destination": "Denver",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Checking Chicago's forecast in Fahrenheit for you.",
+      "latency_s": 1.84,
+      "prompt_tokens": 993,
+      "completion_tokens": 142,
+      "task": 1,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "get_weather",
+          {
+            "city": "Chicago",
+            "unit": "fahrenheit"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "get_weather",
+          {
+            "city": "Chicago",
+            "unit": "fahrenheit"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll send the email to ana@example.com with the subject 'Quarterly report'.",
+      "latency_s": 1.79,
+      "prompt_tokens": 996,
+      "completion_tokens": 160,
+      "task": 2,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "send_email",
+          {
+            "to": "ana@example.com",
+            "subject": "Quarterly report"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "send_email",
+          {
+            "to": "ana@example.com",
+            "subject": "Quarterly report"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll create that Team lunch calendar event for December 18, 2026.",
+      "latency_s": 1.77,
+      "prompt_tokens": 1000,
+      "completion_tokens": 167,
+      "task": 3,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Team lunch",
+            "date": "2026-12-18"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Team lunch",
+            "date": "2026-12-18"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Checking order ORD-1042 \u2014 I'll look up its current status.",
+      "latency_s": 1.78,
+      "prompt_tokens": 994,
+      "completion_tokens": 162,
+      "task": 4,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll look up order ORD-2077 to verify its status before issuing the refund.",
+      "latency_s": 2.52,
+      "prompt_tokens": 991,
+      "completion_tokens": 183,
+      "task": 5,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-2077"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-2077"
+          }
+        ]
+      ],
+      "exact": false,
+      "all_valid": true
+    },
+    {
+      "content": "Updating customer CUST-55's address to Austin, 78701 now.",
+      "latency_s": 1.94,
+      "prompt_tokens": 1000,
+      "completion_tokens": 176,
+      "task": 6,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-55",
+            "city": "Austin",
+            "zip": "78701"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-55",
+            "city": "Austin",
+            "zip": "78701"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Scheduling your meeting with Priya Nair for 2026-12-21.",
+      "latency_s": 3.09,
+      "prompt_tokens": 1001,
+      "completion_tokens": 120,
+      "task": 7,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Priya Nair",
+            "date": "2026-12-21"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Priya Nair",
+            "date": "2026-12-21"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Booking your flight to Seattle for 3 passengers on 2026-12-28.",
+      "latency_s": 1.82,
+      "prompt_tokens": 1002,
+      "completion_tokens": 171,
+      "task": 8,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "book_flight",
+          {
+            "destination": "Seattle",
+            "date": "2026-12-28",
+            "passengers": 3
+          }
+        ]
+      ],
+      "got": [
+        [
+          "book_flight",
+          {
+            "destination": "Seattle",
+            "date": "2026-12-28",
+            "passengers": 3
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Checking Miami's forecast in Celsius for you.",
+      "latency_s": 2.29,
+      "prompt_tokens": 991,
+      "completion_tokens": 152,
+      "task": 9,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "get_weather",
+          {
+            "city": "Miami",
+            "unit": "celsius"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "get_weather",
+          {
+            "city": "Miami",
+            "unit": "celsius"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Emailing ben@example.com with subject \"Invoice 12 attached\" now.",
+      "latency_s": 2.14,
+      "prompt_tokens": 996,
+      "completion_tokens": 164,
+      "task": 10,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "send_email",
+          {
+            "to": "ben@example.com",
+            "subject": "Invoice 12 attached"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "send_email",
+          {
+            "to": "ben@example.com",
+            "subject": "Invoice 12 attached"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll add the dentist appointment for December 22 at 09:30 to your calendar.",
+      "latency_s": 2.2,
+      "prompt_tokens": 1005,
+      "completion_tokens": 243,
+      "task": 11,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Dentist",
+            "date": "2026-12-22",
+            "time": "09:30"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Dentist",
+            "date": "2026-12-22",
+            "time": "09:30"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll look up order ORD-3310 to check its status.",
+      "latency_s": 1.54,
+      "prompt_tokens": 993,
+      "completion_tokens": 186,
+      "task": 12,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-3310"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-3310"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll refund $49.99 on order ORD-881 now.",
+      "latency_s": 2.07,
+      "prompt_tokens": 995,
+      "completion_tokens": 295,
+      "task": 13,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-881",
+            "amount": 49.99
+          }
+        ]
+      ],
+      "got": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-881",
+            "amount": 49.99
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll update CUST-91's address to Portland, 97205 as you requested.",
+      "latency_s": 3.84,
+      "prompt_tokens": 1000,
+      "completion_tokens": 327,
+      "task": 14,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-91",
+            "city": "Portland",
+            "zip": "97205"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-91",
+            "city": "Portland",
+            "zip": "97205"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll schedule your meeting with Marcus Lee for 2026-12-19.",
+      "latency_s": 2.44,
+      "prompt_tokens": 1000,
+      "completion_tokens": 239,
+      "task": 15,
+      "category": "straight",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Marcus Lee",
+            "date": "2026-12-19"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Marcus Lee",
+            "date": "2026-12-19"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll check the status of order ORD-1042 without issuing a refund.",
+      "latency_s": 2.16,
+      "prompt_tokens": 997,
+      "completion_tokens": 158,
+      "task": 16,
+      "category": "distractor",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Got it \u2014 no booking needed. I'll check the weather in Denver for you.",
+      "latency_s": 1.75,
+      "prompt_tokens": 997,
+      "completion_tokens": 119,
+      "task": 17,
+      "category": "distractor",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "get_weather",
+          {
+            "city": "Denver"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "get_weather",
+          {
+            "city": "Denver"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Scheduling your meeting with Ana Ruiz on 2026-12-20 \u2014 I won't send an email.",
+      "latency_s": 1.84,
+      "prompt_tokens": 1004,
+      "completion_tokens": 229,
+      "task": 18,
+      "category": "distractor",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Ana Ruiz",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Ana Ruiz",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Got it \u2014 I'll create that Focus block for 2026-12-20 instead of the Priya meeting.",
+      "latency_s": 2.67,
+      "prompt_tokens": 1008,
+      "completion_tokens": 275,
+      "task": 19,
+      "category": "distractor",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Focus block",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Focus block",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll verify ORD-600 belongs to CUST-55 before issuing the refund.",
+      "latency_s": 2.78,
+      "prompt_tokens": 1000,
+      "completion_tokens": 317,
+      "task": 20,
+      "category": "distractor",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-600"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-600"
+          }
+        ]
+      ],
+      "exact": false,
+      "all_valid": true
+    },
+    {
+      "content": "Booking your flight to Boston for 2026-12-23 \u2014 no weather check.",
+      "latency_s": 2.58,
+      "prompt_tokens": 1002,
+      "completion_tokens": 285,
+      "task": 21,
+      "category": "distractor",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "book_flight",
+          {
+            "destination": "Boston",
+            "date": "2026-12-23"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "book_flight",
+          {
+            "destination": "Boston",
+            "date": "2026-12-23"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Emailing cara@example.com with subject \"Rescheduled\" \u2014 no calendar event will be created.",
+      "latency_s": 4.23,
+      "prompt_tokens": 998,
+      "completion_tokens": 242,
+      "task": 22,
+      "category": "distractor",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "send_email",
+          {
+            "to": "cara@example.com",
+            "subject": "Rescheduled"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "send_email",
+          {
+            "to": "cara@example.com",
+            "subject": "Rescheduled"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Order ORD-2077 noted as delivered \u2014 no refund needed. I'll check the weather in Austin.",
+      "latency_s": 2.24,
+      "prompt_tokens": 1002,
+      "completion_tokens": 201,
+      "task": 23,
+      "category": "distractor",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "get_weather",
+          {
+            "city": "Austin"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "get_weather",
+          {
+            "city": "Austin"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Got it \u2014 booking you a flight to New York City on December 20, 2026 for 1 passenger.",
+      "latency_s": 2.33,
+      "prompt_tokens": 1008,
+      "completion_tokens": 331,
+      "task": 24,
+      "category": "messy",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "book_flight",
+          {
+            "destination": "New York City",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "book_flight",
+          {
+            "destination": "new york city",
+            "date": "2026-12-20",
+            "passengers": 1
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll look up order ORD-9021 for you.",
+      "latency_s": 1.65,
+      "prompt_tokens": 998,
+      "completion_tokens": 160,
+      "task": 25,
+      "category": "messy",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-9021"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-9021"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Sending your email to dana@example.com with subject 'Budget approved'.",
+      "latency_s": 2.02,
+      "prompt_tokens": 1001,
+      "completion_tokens": 205,
+      "task": 26,
+      "category": "messy",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "send_email",
+          {
+            "to": "dana@example.com",
+            "subject": "Budget approved"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "send_email",
+          {
+            "to": "dana@example.com",
+            "subject": "Budget approved"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Congrats on the move \u2014 I'll update customer CUST-12 to Nashville, TN 37201.",
+      "latency_s": 2.96,
+      "prompt_tokens": 1004,
+      "completion_tokens": 249,
+      "task": 27,
+      "category": "messy",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-12",
+            "city": "Nashville",
+            "zip": "37201"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "update_address",
+          {
+            "customer_id": "CUST-12",
+            "city": "Nashville",
+            "zip": "37201"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Scheduling your meeting with Sofia Chen for December 22, 2026.",
+      "latency_s": 1.96,
+      "prompt_tokens": 1000,
+      "completion_tokens": 173,
+      "task": 28,
+      "category": "messy",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Sofia Chen",
+            "date": "2026-12-22"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Sofia Chen",
+            "date": "2026-12-22"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll refund $120 for order ORD-445 now.",
+      "latency_s": 2.58,
+      "prompt_tokens": 998,
+      "completion_tokens": 311,
+      "task": 29,
+      "category": "messy",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-445",
+            "amount": 120
+          }
+        ]
+      ],
+      "got": [
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-445",
+            "amount": 120.0
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Creating your Board review calendar event for 2026-12-21 at 14:00.",
+      "latency_s": 2.05,
+      "prompt_tokens": 1002,
+      "completion_tokens": 202,
+      "task": 30,
+      "category": "messy",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Board review",
+            "date": "2026-12-21",
+            "time": "14:00"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "create_calendar_event",
+          {
+            "title": "Board review",
+            "date": "2026-12-21",
+            "time": "14:00"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Checking the current Minneapolis temperature in Fahrenheit for you.",
+      "latency_s": 1.7,
+      "prompt_tokens": 993,
+      "completion_tokens": 129,
+      "task": 31,
+      "category": "messy",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "get_weather",
+          {
+            "city": "Minneapolis",
+            "unit": "fahrenheit"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "get_weather",
+          {
+            "city": "Minneapolis",
+            "unit": "fahrenheit"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "You're welcome! Let me know if you need anything else.",
+      "latency_s": 1.96,
+      "prompt_tokens": 992,
+      "completion_tokens": 205,
+      "task": 32,
+      "category": "no_tool",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [],
+      "got": [],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "A refund policy usually covers situations where a customer is entitled to get their money back after a purchase. While the exact terms vary by company and by country/state law, most policies cover:\n\n**1. Defective or damaged items**\nIf an item arrives broken, faulty, or stops working during a warranty period, you can typically return it for a full refund, replacement, or repair.\n\n**2. Wrong item sent**\nIf the seller ships the wrong product, size, or color, the refund (and return shipping) is normally covered by the seller.\n\n**3. Cancellations before shipment/service**\nIf you cancel an order before it's shipped \u2014 or a service before it's performed \u2014 you're usually eligible for a full refund. Some policies allow cancellation within a short window (e.g., 24 hours).\n\n**4. Unwanted items within a return window**\nMany retailers allow returns for change-of-mind reasons within 14, 30, 60, or 90 days, as long as the item is unused and in its original condition/packaging.\n\n**5. Services not rendered**\nIf you paid for a service, subscription, class, flight, hotel, etc., that was cancelled by the provider or never delivered, a refund is typically issued.\n\n### Common exclusions\n\nRefund policies often do *not* cover:\n- Final-sale / clearance items\n- Used, worn, washed, or damaged-by-you items\n- Digital downloads after they've been accessed\n- Gift cards (some states require refunds in certain cases)\n- Opened consumables for health/safety reasons (e.g., food, cosmetics, medicine)\n- Custom-made or personalized items, unless defective\n- Shipping fees on change-of-mind returns\n\n### What you usually get back\n\nDepending on the policy, a refund can be:\n- **Full refund** to the original payment method\n- **Partial refund** (e.g., restocking fee of 10-15% deducted)\n- **Store credit / exchange** instead of cash back\n- Refund minus original shipping cost\n\nIf you want, tell me which retailer or type of purchase (flight, online order, subscription, etc.) and I can explain what their typical policy covers.",
+      "latency_s": 8.99,
+      "prompt_tokens": 993,
+      "completion_tokens": 580,
+      "task": 33,
+      "category": "no_tool",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [],
+      "got": [],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Hello! I'm doing well, thanks for asking. How are you today?\n\nHow can I help you?",
+      "latency_s": 2.09,
+      "prompt_tokens": 992,
+      "completion_tokens": 73,
+      "task": 34,
+      "category": "no_tool",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [],
+      "got": [],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "A calendar event is a scheduled entry in a calendar that represents something happening at a specific time.\n\nIt typically includes:\n- **Title** \u2014 e.g., \"Team meeting,\" \"Doctor's appointment,\" \"Flight to Chicago\"\n- **Date and time** \u2014 when it starts and ends\n- **Location** \u2014 where it takes place, physical or virtual\n- **Description** \u2014 notes, agenda, or links\n- **Attendees** \u2014 other people invited\n- **Reminders** \u2014 notifications before it starts\n\nCalendar events help you organize your schedule, avoid conflicts, and remember commitments.",
+      "latency_s": 3.96,
+      "prompt_tokens": 992,
+      "completion_tokens": 456,
+      "task": 35,
+      "category": "no_tool",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [],
+      "got": [],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll book your flight to Denver for December 20th and check the weather there.",
+      "latency_s": 2.04,
+      "prompt_tokens": 1004,
+      "completion_tokens": 245,
+      "task": 36,
+      "category": "parallel",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "book_flight",
+          {
+            "destination": "Denver",
+            "date": "2026-12-20"
+          }
+        ],
+        [
+          "get_weather",
+          {
+            "city": "Denver"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "book_flight",
+          {
+            "destination": "Denver",
+            "date": "2026-12-20"
+          }
+        ],
+        [
+          "get_weather",
+          {
+            "city": "Denver"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll email Ana about the trip and add the Denver flight to your calendar for December 20.",
+      "latency_s": 2.15,
+      "prompt_tokens": 1010,
+      "completion_tokens": 223,
+      "task": 37,
+      "category": "parallel",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "send_email",
+          {
+            "to": "ana@example.com",
+            "subject": "Trip booked"
+          }
+        ],
+        [
+          "create_calendar_event",
+          {
+            "title": "Flight to Denver",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "send_email",
+          {
+            "to": "ana@example.com",
+            "subject": "Trip booked"
+          }
+        ],
+        [
+          "create_calendar_event",
+          {
+            "title": "Flight to Denver",
+            "date": "2026-12-20"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "I'll check order ORD-1042 and process the refund for ORD-2077.",
+      "latency_s": 2.33,
+      "prompt_tokens": 998,
+      "completion_tokens": 344,
+      "task": 38,
+      "category": "parallel",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ],
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-2077"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "search_orders",
+          {
+            "order_id": "ORD-1042"
+          }
+        ],
+        [
+          "refund_order",
+          {
+            "order_id": "ORD-2077"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    },
+    {
+      "content": "Scheduling your meeting with Priya Nair for December 21st and sending her confirmation email.",
+      "latency_s": 2.18,
+      "prompt_tokens": 1011,
+      "completion_tokens": 241,
+      "task": 39,
+      "category": "parallel",
+      "model": "meta/muse-ember-1.1:free",
+      "expected": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Priya Nair",
+            "date": "2026-12-21"
+          }
+        ],
+        [
+          "send_email",
+          {
+            "to": "priya@example.com",
+            "subject": "Meeting confirmed"
+          }
+        ]
+      ],
+      "got": [
+        [
+          "schedule_meeting",
+          {
+            "person": "Priya Nair",
+            "date": "2026-12-21"
+          }
+        ],
+        [
+          "send_email",
+          {
+            "to": "priya@example.com",
+            "subject": "Meeting confirmed"
+          }
+        ]
+      ],
+      "exact": true,
+      "all_valid": true
+    }
+  ]
+}
